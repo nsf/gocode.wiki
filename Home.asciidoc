@@ -1,0 +1,3 @@
+Welcome to the gocode wiki!
+
+ - https://github.com/nsf/gocode/wiki/KnownEditors[Known Editors]
