@@ -5,3 +5,4 @@ Here's the list of editors that are known to have gocode support:
  * [goclipse](http://code.google.com/p/goclipse)
  * [SublimeText 2](http://www.sublimetext.com) (via [GoSublime](https://github.com/DisposaBoy/GoSublime))
  * [godev](http://github.com/sirnewton01/godev) (support is activated by adding gocode to the system path)
+ * [Wide](https://github.com/b3log/wide) (A Web IDE for Teams using Golang)
