@@ -1,6 +1,6 @@
 Here's the list of editors that are known to have gocode support:
 
- * vim (the plugin is part of the gocode)
+ * vim/neovim (the plugins are part of gocode)
  * emacs (two plugins are part of the gocode for auto-complete-mode and for company-mode)
  * [goclipse](http://code.google.com/p/goclipse)
  * [SublimeText 2](http://www.sublimetext.com) (via [GoSublime](https://github.com/DisposaBoy/GoSublime))
